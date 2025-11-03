@@ -1,0 +1,87 @@
+# =====================================
+# IntelliJ IDEA / JetBrains
+# =====================================
+.idea/
+*.iml
+*.iws
+out/
+*.ipr
+
+# =====================================
+# Java build artifacts
+# =====================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# =====================================
+# Gradle
+# =====================================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**
+!**/src/test/**
+
+# Ignore Gradle cache and local settings
+.gradle/
+**/build/
+**/out/
+**/bin/
+gradle-app.setting
+.gradle-cache/
+
+# =====================================
+# Maven (if using)
+# =====================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# =====================================
+# Logs & temp files
+# =====================================
+*.log
+logs/
+hs_err_pid*
+replay_*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# =====================================
+# OS-generated files
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# Slay the Spire Mod-specific
+# =====================================
+# Output mods folder (if you copy your JARs here)
+mods/
+# Local test saves, config files, or runtime cache
+preferences/
+saves/
+config/
+debug/
+# If you use IntelliJ run configs that dump here:
+run/
+
+# =====================================
+# Misc
+# =====================================
+*.orig
+*.rej
